@@ -1,0 +1,11 @@
+Target,Model,Best Params,CV Macro-F1,Test Accuracy,Test Macro-F1,Test Weighted-F1
+Gear_Type,Logistic Regression,{'C': 10},0.8612,0.9371,0.8778,0.9405
+Gear_Type,Decision Tree,"{'max_depth': 20, 'min_samples_leaf': 1}",0.8246,0.9272,0.8497,0.9291
+Gear_Type,Random Forest,"{'max_depth': None, 'min_samples_leaf': 1, 'n_estimators': 300}",0.8716,0.9577,0.9049,0.9571
+Gear_Type,SVM,"{'C': 1, 'kernel': 'rbf'}",0.873,0.939,0.8792,0.9418
+Gear_Type,MLP,"{'alpha': 0.01, 'hidden_layer_sizes': (128, 64)}",0.8739,0.9315,0.8706,0.936
+Options,Logistic Regression,{'C': 1},0.5541,0.5551,0.5439,0.5572
+Options,Decision Tree,"{'max_depth': 20, 'min_samples_leaf': 1}",0.5139,0.5252,0.508,0.5227
+Options,Random Forest,"{'max_depth': None, 'min_samples_leaf': 1, 'n_estimators': 300}",0.5596,0.5893,0.5722,0.5873
+Options,SVM,"{'C': 1, 'kernel': 'rbf'}",0.5622,0.5713,0.5619,0.5759
+Options,MLP,"{'alpha': 0.0001, 'hidden_layer_sizes': (128, 64)}",0.5571,0.565,0.5559,0.5694

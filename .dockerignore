@@ -1,0 +1,7 @@
+notebooks/
+data/
+report/
+screenshots/
+__pycache__/
+*.ipynb
+.git
